@@ -8,4 +8,4 @@ The reports are generated with the following commands:
 ### scoutsuite
 
 1. `source venv/bin/activate`
-1. `scout aws --profile $PROFILE --regions us-east-1`
+1. `scout aws --profile $PROFILE`
