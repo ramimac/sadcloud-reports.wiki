@@ -1,4 +1,4 @@
-The reports as generated with the following commands:
+The reports are generated with the following commands:
 
 ### prowler
 
