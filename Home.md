@@ -17,6 +17,7 @@ The reports are generated with the following commands:
 
 ### cloudmapper
 
+1. `pipenv shell`
 1. `python cloudmapper.py collect --account ACCOUNT --profile PROFILE --clean`
 1. `python cloudmapper.py report --accounts ACCOUNT`
 1. `sed -i 's/ACCOUNTID/XXXXXXXXXXXX/g' web/account-data/report.html`
